@@ -25,8 +25,7 @@ build and are not supported by this image.
 
 ## Environment variables
 
-Discourse reads its settings from `DISCOURSE_*` variables, which the container writes to `config/discourse.conf` on
-start. The main ones:
+Discourse reads its settings directly from `DISCOURSE_*` environment variables. The main ones:
 
 | Variable                     | Description                                                       |
 |------------------------------|-------------------------------------------------------------------|
