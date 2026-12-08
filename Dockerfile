@@ -131,9 +131,7 @@ cat > /etc/runit/1.d/10-copy-env <<'SCRIPT'
 #!/usr/bin/env bash
 set -e
 env > /root/boot_env
-conf=/var/www/discourse/config/discourse.conf
-/usr/local/bin/ruby -e 'ENV.sort.each { |key, value| puts "#{$1.downcase} = #{value.dump}" if key =~ /^DISCOURSE_(.*)/ }' \
-  | install -m 600 -o discourse -g discourse /dev/stdin "${conf}"
+rm -f /var/www/discourse/config/discourse.conf
 SCRIPT
 
 cat > /etc/runit/1.d/20-prepare-shared <<'SCRIPT'
