@@ -11,7 +11,7 @@ frontend and compressed assets included. Nginx, Unicorn and Sidekiq run in one c
 
 | Discourse line         | Tags                         | Base image                           |
 |------------------------|------------------------------|--------------------------------------|
-| 2026.10 (monthly)      | `2026.10`, `latest`          | `discourse/base` web-only            |
+| 2026.11 (monthly)      | `2026.11`, `latest`          | `discourse/base` web-only            |
 | 2026.7 (ESR)           | `2026.7`                     | `discourse/base` web-only, stable    |
 
 Releases are published as `<line>-rN`, such as `2026.10-r0`, with full-version aliases such as `2026.10.0-r0`. Images

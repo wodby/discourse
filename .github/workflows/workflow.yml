@@ -20,7 +20,7 @@ concurrency:
 
 env:
   # The monthly release and the extended support release (ESR).
-  DISCOURSE_RELEASE: '2026.10.3'
+  DISCOURSE_RELEASE: '2026.11.0'
   DISCOURSE_ESR: '2026.7.7'
 
 jobs:
